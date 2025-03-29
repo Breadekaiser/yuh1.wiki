@@ -121,7 +121,7 @@ print(f"Dataset Loaded: {len(train_dataset)} images")
 3️⃣ Click Run (▶) and check the output.
 
 ✅ The dataset is now batched and ready for training! 🎉
-
+***
 ## 📊 6. Building the DNN
 
 ### ➕🐍 Add a New Code Cell
@@ -155,7 +155,7 @@ print("Model created!")
 3️⃣ Click Run (▶) to check the output.
 
 ✅ Expect “Model created!”—your DNN is ready! 🎉
-
+*** 
 ## 📊 7. Training the Model
 
 ### ➕🐍 Add a New Code Cell
@@ -164,6 +164,7 @@ print("Model created!")
 
 2️⃣ Copy and paste this code:
 
+[ChatGPT prompt for code](https://chatgpt.com/c/67e74e0c-7cc8-8013-a362-0aa60f499e97)
 
  Import optimizer  
 import torch.optim as optim  
@@ -182,20 +183,24 @@ for inputs, labels in train_loader:
     loss.backward()  
     optimizer.step()  
 print("Training started!")  
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e74e0c-7cc8-8013-a362-0aa60f499e97)
+
 3️⃣ Click Run (▶) to check the output.
 
 ✅ “Training started!” means your model is learning! 🎉
-
+*** 
 ##🎨 8. Visualizing Results
 
 ###  📊 Bar Chart: Model Predictions
 
-Step 1: ### ➕🐍 Add a New Code Cell
+Step 1: ➕🐍 Add a New Code Cell
 
 1️⃣ Click + Code to add another cell.
 
 2️⃣ Copy and paste this code:
 
+[ChatGPT prompt for code](https://chatgpt.com/c/67e74ddc-a5c4-8013-9f1a-b35715ee8e65)
 
  Import visualization tools  
 import matplotlib.pyplot as plt  
@@ -206,17 +211,22 @@ output = model(sample)
 plt.bar(range(5), output[0][:5].detach().cpu().numpy())  
 plt.title("Top 5 Predictions")  
 plt.show()  
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e74ddc-a5c4-8013-9f1a-b35715ee8e65)
+
 3️⃣ Click Run (▶) and check the output.
 
 ✅ A bar chart shows the model’s top predictions! 🎉
 
 ## 📊 Accuracy Plot: Model Performance
 
-Step 2: ### ➕🐍 Add a New Code Cell
+Step 2: ➕🐍 Add a New Code Cell
 
 4️⃣ Click + Code to add another cell.
 
 5️⃣ Copy and paste this code:
+
+[ChatGPT prompt for code](https://chatgpt.com/c/67e74da1-1c00-8013-a420-3a6aa8f35e90)
 
  Evaluate accuracy (simplified)  
 correct, total = 0, 0  
@@ -231,11 +241,14 @@ with torch.no_grad():
 accuracy = 100 * correct / total  
 plt.plot([0, 1], [0, accuracy], label="Accuracy")  
 plt.title("Training Accuracy")  
-plt.show()  
+plt.show()
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e74da1-1c00-8013-a420-3a6aa8f35e90)
+  
 6️⃣ Click Run (▶) and check the output.
 
 ✅ A simple plot shows your model’s accuracy! 🎉
-
+*** 
 ## 🎯 9. Wrap-Up & Next Steps
 
 🎉 Congratulations! You learned how to:
@@ -248,24 +261,25 @@ plt.show()
 
 ✅ Visualize predictions and accuracy 🎨
 
-🚀 Next Workshop: Intro to HPC, AI & Jupyter!
+📌 Next Workshop: [🚀Intro to HPC, AI & Jupyter!](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-intro-llms)
 
 🔗 Additional AI Resources 📚
 
-Project Jupyter Documentation
+[Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)
 
-Python Introduction (Use “Previous” and “Next” buttons only)
+[Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use “Previous” and “Next” buttons only)
 
-Fundamentals of Facial Recognition
+[Fundamentals of Facial Recognition](https://learn.microsoft.com/en-us/training/modules/detect-analyze-faces/)
 
-ACCESS CI (Free HPC access via U.S. program)
+[ACCESS CI ](https://access-ci.org/get-started/for-educators/) (Free HPC access via U.S. program)
 
 🎉 You did it! Keep exploring AI, and see you next time! 🚀
-
-📝 Workshop Feedback Survey
+*** 
+## 📝 Workshop Feedback Survey
 
 Thanks for joining us! 🎆
 
 We’d love your thoughts to improve future workshops. 💡
 
 📌 Survey link
+***
