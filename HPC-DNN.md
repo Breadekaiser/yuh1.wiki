@@ -111,7 +111,7 @@ train_dataset = torchvision.datasets.Places365(
 2️⃣ Copy and paste this code:
 
 [ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74e5c-f9a4-8013-b680-c21d855faf4e)
-
+  
  Create DataLoader for efficient batch processing  
 train_loader = torch.utils.data.DataLoader(  
     train_dataset, batch_size=512, shuffle=True, num_workers=16, pin_memory=True  
@@ -141,6 +141,7 @@ import torch.nn as nn
 
  Define a simple CNN  
 class DeepCNN(nn.Module):  
+
     def __init__(self):  
         super(DeepCNN, self).__init__()  
         self.conv1 = nn.Conv2d(3, 64, kernel_size=3, padding=1)  
@@ -208,7 +209,7 @@ Step 1: ➕🐍 Add a New Code Cell
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74ddc-a5c4-8013-9f1a-b35715ee8e65)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74ddc-a5c4-8013-9f1a-b35715ee8e65)
 
  Import visualization tools  
 import matplotlib.pyplot as plt  
@@ -234,7 +235,7 @@ Step 2: ➕🐍 Add a New Code Cell
 
 5️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74da1-1c00-8013-a420-3a6aa8f35e90)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74da1-1c00-8013-a420-3a6aa8f35e90)
 
  Evaluate accuracy (simplified)  
 correct, total = 0, 0  
@@ -289,5 +290,5 @@ Thanks for joining us! 🎆
 
 We’d love your thoughts to improve future workshops. 💡
 
-📌 Survey link
+📌 [Survey link](https://docs.google.com/forms/d/e/1FAIpQLSfqnVP2EwGiwS1RLEvOUH8po0QTlQngSONuWELZ6d-YV5ulyg/viewform)
 ***
