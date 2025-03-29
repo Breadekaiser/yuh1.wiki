@@ -110,6 +110,7 @@ train_dataset = torchvision.datasets.Places365(
 
 2️⃣ Copy and paste this code:
 
+[ChatGPT prompt for code](https://chatgpt.com/c/67e74e5c-f9a4-8013-b680-c21d855faf4e)
 
  Create DataLoader for efficient batch processing  
 train_loader = torch.utils.data.DataLoader(  
@@ -118,6 +119,9 @@ train_loader = torch.utils.data.DataLoader(
 
  Print a confirmation  
 print(f"Dataset Loaded: {len(train_dataset)} images")  
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e74e5c-f9a4-8013-b680-c21d855faf4e)
+
 3️⃣ Click Run (▶) and check the output.
 
 ✅ The dataset is now batched and ready for training! 🎉
@@ -130,6 +134,7 @@ print(f"Dataset Loaded: {len(train_dataset)} images")
 
 2️⃣ Copy and paste this code:
 
+[ChatGPT prompt for code](https://chatgpt.com/c/67e74e9f-aee4-8013-8c5b-36e42626ba96)
 
  Import neural network tools  
 import torch.nn as nn  
@@ -152,6 +157,9 @@ class DeepCNN(nn.Module):
  Create model and move to GPU  
 model = DeepCNN().to(device)  
 print("Model created!")  
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e74e9f-aee4-8013-8c5b-36e42626ba96)
+
 3️⃣ Click Run (▶) to check the output.
 
 ✅ Expect “Model created!”—your DNN is ready! 🎉
