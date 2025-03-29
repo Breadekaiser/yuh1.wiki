@@ -1,4 +1,4 @@
-# 🚀✨ HPC: 📊 Deep Neural Network (DNN) Workshop! ✨🚀
+# 🚀✨ HPC:  Deep Neural Network (DNN) Workshop! ✨🚀
 
 ## 🎯 Goal
 
