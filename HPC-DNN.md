@@ -72,7 +72,7 @@ These tools make complex AI projects faster and easier!
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74b16-4bb4-8013-aa25-2d414e0866a1)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74b16-4bb4-8013-aa25-2d414e0866a1)
 
  Import PyTorch and related tools  
 import torch  
@@ -110,7 +110,7 @@ train_dataset = torchvision.datasets.Places365(
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74e5c-f9a4-8013-b680-c21d855faf4e)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74e5c-f9a4-8013-b680-c21d855faf4e)
 
  Create DataLoader for efficient batch processing  
 train_loader = torch.utils.data.DataLoader(  
@@ -134,7 +134,7 @@ print(f"Dataset Loaded: {len(train_dataset)} images")
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74e9f-aee4-8013-8c5b-36e42626ba96)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74e9f-aee4-8013-8c5b-36e42626ba96)
 
  Import neural network tools  
 import torch.nn as nn  
@@ -172,7 +172,7 @@ print("Model created!")
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74e0c-7cc8-8013-a362-0aa60f499e97)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74e0c-7cc8-8013-a362-0aa60f499e97)
 
  Import optimizer  
 import torch.optim as optim  
@@ -198,7 +198,7 @@ print("Training started!")
 
 ✅ “Training started!” means your model is learning! 🎉
 *** 
-##🎨 8. Visualizing Results
+## 🎨 8. Visualizing Results
 
 ###  📊 Bar Chart: Model Predictions
 
